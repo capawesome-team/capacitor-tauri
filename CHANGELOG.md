@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/capawesome-team/capacitor-tauri/compare/v0.1.1...v0.1.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* stop shipping the crate folder in the npm package ([#11](https://github.com/capawesome-team/capacitor-tauri/issues/11)) ([c644e17](https://github.com/capawesome-team/capacitor-tauri/commit/c644e176dc4985fe29fc0621048260b0be956b4c))
+
 ## [0.1.1](https://github.com/capawesome-team/capacitor-tauri/compare/v0.1.0...v0.1.1) (2026-12-21)
 
 
