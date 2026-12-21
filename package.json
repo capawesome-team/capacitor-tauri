@@ -16,7 +16,6 @@
   },
   "files": [
     "dist/",
-    "crate/",
     "templates/"
   ],
   "author": "Robin Genz <mail@robingenz.dev>",
