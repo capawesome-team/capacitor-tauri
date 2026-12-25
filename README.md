@@ -82,22 +82,17 @@ Tauri requires the **Rust toolchain** and your platform's system dependencies. F
 ## Installation
 
 You can use our **AI-Assisted Setup** to add the platform.
-Add the [Capawesome Skills](https://github.com/capawesome-team/skills) to your AI tool using the following command:
-
-```bash
-npx skills add capawesome-team/skills --skill capacitor-platforms
-```
-
-Then use the following prompt:
+Paste the following prompt into your AI tool:
 
 ```
-Use the `capacitor-platforms` skill from `capawesome-team/skills` to add the `@capawesome/capacitor-tauri` platform to my project.
+Add the `@capawesome/capacitor-tauri` platform to this project, following https://capawesome.io/docs/sdks/capacitor/tauri.md. If you cannot run commands, read that page and give me the steps to do it myself.
 ```
 
 If you prefer **Manual Setup**, add the platform by running the following commands:
 
 ```bash
 npm install @capawesome/capacitor-tauri
+npm install --save-dev @tauri-apps/cli
 npx cap add @capawesome/capacitor-tauri
 ```
 
